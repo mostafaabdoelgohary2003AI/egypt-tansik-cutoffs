@@ -1,10 +1,10 @@
 # ETL run report
 
-- run id: 1
-- started: 2026-12-25T18:19:16+02:00  finished: 2026-12-25T18:19:17+02:00
+- run id: 2
+- started: 2026-12-26T02:49:48+02:00  finished: 2026-12-26T02:49:48+02:00
 - pages: 78 (fetched 0, reused 78, failed 0)
 - records in: 39817
-- rows loaded: 39813 inserted, 0 updated (idempotent upsert)
+- rows loaded: 0 inserted, 39813 updated (idempotent upsert)
 - rows rejected: 4
 
 ## Rows per certificate
