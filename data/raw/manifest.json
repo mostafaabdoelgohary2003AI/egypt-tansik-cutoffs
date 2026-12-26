@@ -1,0 +1,392 @@
+{
+ "Fani2021_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/1.html",
+  "sha256": "9071bdf101f220e8c57caf740bbfb4c443040d241362c5f74664adbf41689a07",
+  "kind": "technical"
+ },
+ "Fani2021_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/2.html",
+  "sha256": "75258bb11bf0c0ddd695188d877a496bac3070d91df3b65c025d541dfba95426",
+  "kind": "technical"
+ },
+ "Fani2021_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/3.html",
+  "sha256": "7164409aa180302a75cf61da3ea41d258bb5a57e1d1126c726322e448fd637a5",
+  "kind": "technical"
+ },
+ "Fani2021_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/4.html",
+  "sha256": "921a464f3f0855cd085fe6b28a52541e636e41e96ce7d7d7c52a0d70e0c75194",
+  "kind": "technical"
+ },
+ "Fani2021_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/5.html",
+  "sha256": "ce75d10802a2ff1a772d2658e8d68c908b7ae21084f24ad8b53a937b00dbc6eb",
+  "kind": "technical"
+ },
+ "Fani2021_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/6.html",
+  "sha256": "c89419660a275ff45568d6d6d9400631b1cb01240ec36643b754764cefe12625",
+  "kind": "technical"
+ },
+ "Fani2021_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/7.html",
+  "sha256": "8d47456f4596012be45b8b127cda6382e383921fcfbb931499aac189d08ddb04",
+  "kind": "technical"
+ },
+ "Fani2021_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2021/9.html",
+  "sha256": "95fca0e797bf49d5c27d5492d6a0724ba12c7ee37ed72da1df41ed335c630aa9",
+  "kind": "technical"
+ },
+ "Fani2022_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/1.html",
+  "sha256": "7379ad71e65dc910f3874842b1b057c840cf3d91ebcc8a237b13e0064e6e0618",
+  "kind": "technical"
+ },
+ "Fani2022_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/2.html",
+  "sha256": "acd4145e8b53e1b20143d06a8437e51d459c358b2e0778ad47fcb54506c84257",
+  "kind": "technical"
+ },
+ "Fani2022_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/3.html",
+  "sha256": "479aefd848a44fa2f34ad0efa3a75bb61cdc7455c07ad9ecf62236aa674ffc9a",
+  "kind": "technical"
+ },
+ "Fani2022_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/4.html",
+  "sha256": "8cc56a191f3736cb12fb69c4d52d71264e9196a12e0dcf71facb8deffdfe626b",
+  "kind": "technical"
+ },
+ "Fani2022_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/5.html",
+  "sha256": "309391988a31e5c7a2ed5b95ecd9c66ff7b2de2189e1ddd558bad2f457144e90",
+  "kind": "technical"
+ },
+ "Fani2022_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/6.html",
+  "sha256": "559bd59686aaa9b39f2eafed8f0c370ed0bf4a60fcd90ab5b10d8b4db8324bb4",
+  "kind": "technical"
+ },
+ "Fani2022_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/7.html",
+  "sha256": "1bfc39517d54803f8f490a7e58588648318f65885cef2d34f90e574d7bffbe40",
+  "kind": "technical"
+ },
+ "Fani2022_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2022/9.html",
+  "sha256": "af257547656dc6a6b3c3f75fb376336d8278a06654a5c0cf32f93cb4ebbbff16",
+  "kind": "technical"
+ },
+ "Fani2023_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/1.html",
+  "sha256": "4e423ba63321c648ac96542e7f69b8f460ea1ee4e380ff3e86a86b48a8091e25",
+  "kind": "technical"
+ },
+ "Fani2023_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/2.html",
+  "sha256": "f6e4dae6bce2a95fd2d258c79d41afc0c462866caca80b31f7013aecc9c819b4",
+  "kind": "technical"
+ },
+ "Fani2023_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/3.html",
+  "sha256": "df896190e19261f723cc48e380c8959649b76fd3948e28f1f4fa6fb9b3943704",
+  "kind": "technical"
+ },
+ "Fani2023_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/4.html",
+  "sha256": "53e82655acf759d987b7d7ab285c5b8df383031915ef847ec38021e308f40596",
+  "kind": "technical"
+ },
+ "Fani2023_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/5.html",
+  "sha256": "ef7048f1573e81ed80ee0d7b5674a6274b2b7aaac2565af2d18b1d1263cdb302",
+  "kind": "technical"
+ },
+ "Fani2023_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/6.html",
+  "sha256": "df15d02d5e50c39661cb8268962349b44fcda83c5673b7ee16a4e0e24cee3ba5",
+  "kind": "technical"
+ },
+ "Fani2023_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/7.html",
+  "sha256": "8ffabc570508ef20e1b44984c3680666639a2d62e19666ec739122a126633196",
+  "kind": "technical"
+ },
+ "Fani2023_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2023/9.html",
+  "sha256": "77d7fe73234266e332e97536afd09f4884f21431984275d3636aa2ba0b295b9a",
+  "kind": "technical"
+ },
+ "Fani2024_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/1.html",
+  "sha256": "bbbedf456d08204c047f67bd6a676bd9d77b70ddfb33435978a990d23becdf8e",
+  "kind": "technical"
+ },
+ "Fani2024_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/2.html",
+  "sha256": "e61058bfd9aeb1836991726db145d8626c27a86982fb5587ae6377cdcdc3cc35",
+  "kind": "technical"
+ },
+ "Fani2024_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/3.html",
+  "sha256": "3e4cc5a0a344b85d0c0126ec4048239e0560ce55f65e3456f8ed72685a555c57",
+  "kind": "technical"
+ },
+ "Fani2024_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/4.html",
+  "sha256": "ab386a096d8a6a38ab0ed993205eb053d9574e577fcc8e2a50aa4d4a8b672007",
+  "kind": "technical"
+ },
+ "Fani2024_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/5.html",
+  "sha256": "1dc970b9cfc43bb09cb659c222c07e2704056950e7fac2638320cd32d7ff02fb",
+  "kind": "technical"
+ },
+ "Fani2024_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/6.html",
+  "sha256": "e2c62dbee1bfa5ea80969c30f7106a6cba09ab6256bec92dc883c17aa0de52ad",
+  "kind": "technical"
+ },
+ "Fani2024_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/7.html",
+  "sha256": "32df4db2366236e674decae81ce36bda910b0ee5d66661eed0fcd5a97d139864",
+  "kind": "technical"
+ },
+ "Fani2024_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2024/9.html",
+  "sha256": "e6dc22c7627b42248a2099b51d26fa96183cf7a578961c4338dffa1b38c0fe91",
+  "kind": "technical"
+ },
+ "Fani2025_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/1.html",
+  "sha256": "426e4237f635a9902198a241626e12eaaa90c9e331addc45790a927ba51c1aae",
+  "kind": "technical"
+ },
+ "Fani2025_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/2.html",
+  "sha256": "62bdafeb00aea1187158624999f05163972efaff71b2ae5e0606d7fad5e866d2",
+  "kind": "technical"
+ },
+ "Fani2025_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/3.html",
+  "sha256": "8814330073101458b9e6f751815e67cf6c8d9108bfc14dcb17c8b2ba5b43de81",
+  "kind": "technical"
+ },
+ "Fani2025_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/4.html",
+  "sha256": "44b155a2817a454a3eeeba9e458d220b3a5301846c04194122bd2c3abda880b6",
+  "kind": "technical"
+ },
+ "Fani2025_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/5.html",
+  "sha256": "5efcd2ec2362e4e659517d62a985ff02d2d1245bbb5a7676175b5332c990e1f6",
+  "kind": "technical"
+ },
+ "Fani2025_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/6.html",
+  "sha256": "d9e303e4b6f781143d2d1340e610e0d5213de6a65c80a4b3adebaa697cb69f33",
+  "kind": "technical"
+ },
+ "Fani2025_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/7.html",
+  "sha256": "827b5cfaf14cac1da4d054893192ec418b150f6a65fbbe67658ff9771cdc8c7b",
+  "kind": "technical"
+ },
+ "Fani2025_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2025/9.html",
+  "sha256": "84aee631f2c894db35d4476ea37ab70cea16506adc0c70627cdaa0c68714c766",
+  "kind": "technical"
+ },
+ "Fani2026_1": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/1.html",
+  "sha256": "2a5d893b0acdf47a10face19f38d81eb8eac3c506d82d3b90cc18a78929fb66c",
+  "kind": "technical"
+ },
+ "Fani2026_2": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/2.html",
+  "sha256": "51cb770a1d37765ec8826a769adc8418cca124d53c998b88bd5d4e6acd312f57",
+  "kind": "technical"
+ },
+ "Fani2026_3": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/3.html",
+  "sha256": "a710eac213967b88275e831256000c8adc932d5e6176aaae1007f071cd7acebf",
+  "kind": "technical"
+ },
+ "Fani2026_4": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/4.html",
+  "sha256": "938cc0cbb661bf85ff7a79a5bc6e79c6ac1f50391d3c432218b5606fae992b26",
+  "kind": "technical"
+ },
+ "Fani2026_5": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/5.html",
+  "sha256": "5c8c3af83b3e0928f21a3d6d9b791bb750f1e0739dc775079592b324b6eaff18",
+  "kind": "technical"
+ },
+ "Fani2026_6": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/6.html",
+  "sha256": "37bb5d4739ef413ec2bb27a928a964020c7848c37983cb797753dae65a8f386d",
+  "kind": "technical"
+ },
+ "Fani2026_7": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/7.html",
+  "sha256": "febe1825ec9c81e9b25a10488d412a81de19f44cd893cdc38d1aeb67ea8e0e35",
+  "kind": "technical"
+ },
+ "Fani2026_9": {
+  "url": "https://tansik.digital.gov.eg/application/Certificates/Fani/Limits/2026/9.html",
+  "sha256": "c4a1300c6ae944a1ddf21f973ffe8808ee4241de11f03224c9a28e23fe7d689f",
+  "kind": "technical"
+ },
+ "LimitA2014": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2014.htm",
+  "sha256": "8e744117064dbb69047a37b328f162fdd22732dfa3e4c28abefb24421d403017",
+  "kind": "general"
+ },
+ "LimitA2015": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2015.htm",
+  "sha256": "25880e03ac45b1f1ac8e743b1ea1cdd6d0ee08cfe667fe9e17be094661daf19c",
+  "kind": "general"
+ },
+ "LimitA2016": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2016.htm",
+  "sha256": "99946832af7d75a8bff3d05b38c64037da3aa4fcd37c355de08c2a87890c2f8e",
+  "kind": "general"
+ },
+ "LimitA2017": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2017.htm",
+  "sha256": "0fa4e74bd0b1e78e598d4e26825fb25a430fa7a76bd231dc324809c450a827e4",
+  "kind": "general"
+ },
+ "LimitA2018": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2018.htm",
+  "sha256": "69c1e877475832631d0843262d732bf321412bcd8227ac9dc7b00ac7062943f2",
+  "kind": "general"
+ },
+ "LimitA2019": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2019.htm",
+  "sha256": "13620bd7db470adbfda718ee80efee7212cfdb09da154050a075ab506c86b4d1",
+  "kind": "general"
+ },
+ "LimitA2020": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2020.htm",
+  "sha256": "df995a9ef7a98d336566c61169914ebfb98265e1716ac54aabcf8ba7558ea658",
+  "kind": "general"
+ },
+ "LimitA2021": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2021.htm",
+  "sha256": "9d1cc9b2a52da498d0a8de8d4e3c0aed79434624d5cf2100028887a7113bd964",
+  "kind": "general"
+ },
+ "LimitA2022": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2022.htm",
+  "sha256": "f06dbc78c0c21333af99cef301a42fc7f52931dda74c52aea7376b0c57fe9c14",
+  "kind": "general"
+ },
+ "LimitA2023": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2023.htm",
+  "sha256": "7d1b2a7a6b26d45ac9c4695c755460852b1c26ff6cd29b8127a077b949aa5ef6",
+  "kind": "general"
+ },
+ "LimitA2024": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2024.htm",
+  "sha256": "a320406ead108e5755277ddeca57651766a8d2f47eb602b947b05bcf9c877bb3",
+  "kind": "general"
+ },
+ "LimitA2025": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2025.htm",
+  "sha256": "ee02f48990e5572845ec910ad3a578ff963254e8fda15320d9075c3fbb590fc5",
+  "kind": "general"
+ },
+ "LimitA2026": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitA2026.htm",
+  "sha256": "2ab6b4f4834478cfa969f39d907cdc8bd09dd8cf5670a3a483711fbbb0980c79",
+  "kind": "general"
+ },
+ "LimitAo2025": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitAo2025.htm",
+  "sha256": "b757bb8c3b85c032bfb4732906c0b95d2d917e984a23a2ed5b366a21f45ef1d4",
+  "kind": "general"
+ },
+ "LimitAo2026": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitAo2026.htm",
+  "sha256": "01f1728ab085dd28f9898c20f0ff17c83e3d3480a69b5cecfa6bb4268339b6b9",
+  "kind": "general"
+ },
+ "LimitE2014": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2014.htm",
+  "sha256": "4ea04f43db1138b8c827d7086d3f649ee38e6c24074e5892fe22642e033bf672",
+  "kind": "general"
+ },
+ "LimitE2015": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2015.htm",
+  "sha256": "304ff244a8659a72c4651bbadb265cfb3b7e5620d8926b428d955a38624abe5f",
+  "kind": "general"
+ },
+ "LimitE2016": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2016.htm",
+  "sha256": "875bc2e14243edb6a743c813d0c2befa8741de3056c3e40daad6a038070c264e",
+  "kind": "general"
+ },
+ "LimitE2017": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2017.htm",
+  "sha256": "088122da791c58d109045cfa0486cda210b401cce1328a780322b77fdacc266d",
+  "kind": "general"
+ },
+ "LimitE2018": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2018.htm",
+  "sha256": "3ba70b060a5a0e0ccfd18e0d764f4a141e9d24c5d883bd61faab5f05a23a0335",
+  "kind": "general"
+ },
+ "LimitE2019": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2019.htm",
+  "sha256": "ced0dd2cd8e44c25d0408dafd34f38663dcb25d5508422ef093dfd1b0e381d16",
+  "kind": "general"
+ },
+ "LimitE2020": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2020.htm",
+  "sha256": "4afc0acb4ace7d54c1a2caa8c9d6d67974d5b17cb17da7c9a41f363ebbe9ad89",
+  "kind": "general"
+ },
+ "LimitE2021": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2021.htm",
+  "sha256": "918bca701c0c672502f58c7ac82ce597943c8ab963f36342ec1ee110d0811fc0",
+  "kind": "general"
+ },
+ "LimitE2022": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2022.htm",
+  "sha256": "c510b30a9f71a0387402375d9fcfb5d273053051ffbaf18513924e4cbeafce40",
+  "kind": "general"
+ },
+ "LimitE2023": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2023.htm",
+  "sha256": "e1dc9921b8799e03047c4a700209b92fe83b9f3cc4a90557a513f1811cf8dcde",
+  "kind": "general"
+ },
+ "LimitE2024": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2024.htm",
+  "sha256": "a323dffe5b91f220c32adb5bdc8d935d658ddc098423071846764d501207a243",
+  "kind": "general"
+ },
+ "LimitE2025": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2025.htm",
+  "sha256": "0114072e1b87ba1c5af73d03d5aeda4b40ad1cc994c81000d8f6976877df5c21",
+  "kind": "general"
+ },
+ "LimitE2026": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitE2026.htm",
+  "sha256": "c0dc6ff6705aa0e91dd97db0ff9989ec828221a1d103a7049225da90a692e142",
+  "kind": "general"
+ },
+ "LimitEo2025": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitEo2025.htm",
+  "sha256": "5b7c1974ac558152f2d53a35bfeb8d36f00555bb57603e3775bea626da042c81",
+  "kind": "general"
+ },
+ "LimitEo2026": {
+  "url": "https://tansik.digital.gov.eg/Application/Certificates/Thanwy/Limits/LimitEo2026.htm",
+  "sha256": "19a7acdd7b14688b4b664f186fb9e28c935d51a66b48c68725199cdc34a1c307",
+  "kind": "general"
+ }
+}

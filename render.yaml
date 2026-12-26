@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: egypt-tansik-cutoffs
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/health
+    autoDeploy: true

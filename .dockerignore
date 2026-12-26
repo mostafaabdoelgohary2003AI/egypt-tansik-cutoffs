@@ -1,0 +1,9 @@
+.git
+web/node_modules
+web/.next
+web/out
+data/warehouse.db
+data/models
+docs/figures/*.html
+__pycache__
+*.pyc

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'NotoAr'; src: local('Noto Sans Arabic'), local('NotoSansArabic-Regular'); }
+  :root{
+    --bg:#0d1418; --panel:#121d23; --panel2:#16242c; --line:#23353f;
+    --ink:#e9f2f5; --muted:#8fa6b1; --teal:#17C5C5; --blue:#1B7FC4; --amber:#e0b34d;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--ink); font-family:'NotoAr','Noto Sans Arabic',sans-serif;
+       width:960px; padding:34px 30px 30px; }
+  .mono{font-family:'DejaVu Sans Mono',monospace; direction:ltr; unicode-bidi:embed; color:var(--teal); font-size:13px}
+  header{border-bottom:1px solid var(--line); padding-bottom:16px; margin-bottom:20px}
+  h1{font-size:30px; font-weight:700; letter-spacing:0}
+  header p{color:var(--muted); font-size:15px; margin-top:6px}
+  .stage{margin-bottom:16px}
+  .stage-h{display:flex; align-items:center; gap:10px; margin-bottom:9px}
+  .num{width:24px;height:24px;border-radius:50%;background:var(--teal);color:#06262a;font-size:13px;
+       display:flex;align-items:center;justify-content:center;font-weight:700}
+  .stage-h h2{font-size:17px;font-weight:700}
+  .stage-h .hint{color:var(--muted);font-size:12px;margin-inline-start:auto}
+  .row{display:flex; gap:9px; flex-wrap:wrap}
+  .box{background:var(--panel); border:1px solid var(--line); border-radius:9px; padding:10px 12px; flex:1 1 0; min-width:150px}
+  .box .t{font-size:14px; font-weight:600; margin-bottom:3px}
+  .box .d{font-size:12px; color:var(--muted); line-height:1.55}
+  .box.accent{border-color:rgba(23,197,197,.55)}
+  .box.blue{border-color:rgba(27,127,196,.55)}
+  .box.amber{border-color:rgba(224,179,77,.5)}
+  .arrow{display:flex; justify-content:center; color:var(--teal); font-size:15px; line-height:1; margin:7px 0}
+  .fact{background:linear-gradient(180deg,#16242c,#132028); border:1px solid rgba(23,197,197,.7);
+        border-radius:11px; padding:12px 14px; margin-bottom:9px}
+  .fact .t{font-size:15px;font-weight:700}
+  .fact .d{font-size:12px;color:var(--muted);margin-top:3px}
+  .dims{display:grid; grid-template-columns:1fr 1fr; gap:9px}
+  .chain{display:flex; align-items:stretch; gap:7px}
+  .chain .box{flex:1}
+  .chev{display:flex;align-items:center;color:var(--blue);font-size:14px}
+  table.schema{width:100%; border-collapse:collapse; font-size:12px}
+  table.schema td{padding:5px 8px; border-bottom:1px solid var(--line); vertical-align:top}
+  table.schema td.k{color:var(--teal); font-family:'DejaVu Sans Mono',monospace; direction:ltr; text-align:left; white-space:nowrap}
+  footer{margin-top:18px; border-top:1px solid var(--line); padding-top:12px; color:var(--muted); font-size:12px; line-height:1.7}
+  .pill{display:inline-block; border:1px solid var(--line); border-radius:20px; padding:3px 10px; font-size:11.5px; color:var(--muted); margin:0 0 6px 6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>معمارية مشروع توقّع تنسيق الجامعات المصرية</h1>
+  <p>ETL &nbsp;→&nbsp; مستودع Starflake &nbsp;→&nbsp; FastAPI &nbsp;→&nbsp; Next.js &nbsp;→&nbsp; استضافة</p>
+</header>
+
+<div class="stage">
+  <div class="stage-h"><span class="num">١</span><h2>المصادر الرسمية</h2><span class="hint">tansik.digital.gov.eg — كل صفحة تُحفظ بنسختها الخام</span></div>
+  <div class="row">
+    <div class="box"><div class="t">بيانات الحد الأدنى</div><div class="d">الثانوية العامة — علمي وأدبي — نظام حديث وقديم — ٢٠١٤ إلى ٢٠٢٦</div></div>
+    <div class="box"><div class="t">الثانوي الفني</div><div class="d">صناعي / تجاري / زراعي / سياحي وفندقي — ٣ و٥ سنوات — ٢٠٢١ إلى ٢٠٢٦</div></div>
+    <div class="box"><div class="t">الخاصة والأهلية</div><div class="d">نسب مئوية لكل مجموعة كليات — ٢٠٢٥ و٢٠٢٦</div></div>
+  </div>
+  <div class="row" style="margin-top:9px">
+    <div class="box"><div class="t">دليل القبول</div><div class="d">قواعد القبول لكل شعبة — أساس تعيين الشعبة عند غياب التسمية</div></div>
+    <div class="box"><div class="t">المعاهد والجامعات التكنولوجية</div><div class="d">داخل جداول الثانوية العامة والفنية — نوع مؤسسة مستقل</div></div>
+    <div class="box amber"><div class="t">الشهادات المعادلة</div><div class="d">قسم منفصل على البوابة — لم يُجمع بعد، مذكور كخطوة تالية</div></div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<div class="stage">
+  <div class="stage-h"><span class="num">٢</span><h2>ETL</h2><span class="hint">قابل لإعادة التشغيل بدون تكرار</span></div>
+  <div class="row">
+    <div class="box accent"><div class="t">استخراج</div><div class="d">تحميل الصفحات وحفظ النص الخام + بصمة SHA-256 ووقت السحب</div></div>
+    <div class="box accent"><div class="t">تحويل وتنظيف</div><div class="d">تطبيع عربي، فصل الكلية عن الجامعة، المحافظة، النسبة من مجموع السنة، تعيين الشعبة</div></div>
+    <div class="box accent"><div class="t">فحوصات الجودة</div><div class="d">نطاق الدرجة، التكرار، الأسماء غير المطابقة، تطابق عدد الصفوف مع الصفحة</div></div>
+    <div class="box accent"><div class="t">تحميل</div><div class="d">Upsert على مفتاح طبيعي — إعادة التشغيل تحدّث ولا تضاعف، مع سجل صفوف مقبولة ومرفوضة</div></div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<div class="stage">
+  <div class="stage-h"><span class="num">٣</span><h2>المستودع — Starflake</h2><span class="hint">نجوم حول الحقيقة، وتطبيع واحد فقط لفرع الشهادة</span></div>
+  <div class="fact">
+    <div class="t">fact_cutoff</div>
+    <div class="d">الدرجة المنشورة · النسبة من المجموع · نوع القبول (عادي / انتساب موجه) · بمصروفات · دليل تعيين الشعبة · علم الجودة</div>
+  </div>
+  <div class="chain" style="margin-bottom:9px">
+    <div class="box blue"><div class="t">dim_certificate</div><div class="d">عامة / فنية · نوع · قطاع · مدة الدراسة</div></div>
+    <div class="chev">◀</div>
+    <div class="box blue"><div class="t">dim_stream</div><div class="d">علوم · رياضة · أدبي · غير محدد · فني</div></div>
+    <div class="chev">◀</div>
+    <div class="box blue"><div class="t">dim_system</div><div class="d">حديث / قديم + مجموع الدرجات</div></div>
+  </div>
+  <div class="dims">
+    <div class="box"><div class="t">dim_year</div><div class="d">السنة</div></div>
+    <div class="box"><div class="t">dim_faculty</div><div class="d">الكلية / التخصص + العائلة</div></div>
+    <div class="box"><div class="t">dim_university</div><div class="d">الجامعة + المحافظة + النوع: حكومي / أهلي / خاص / تكنولوجي / معهد</div></div>
+    <div class="box"><div class="t">dim_source</div><div class="d">رابط الصفحة الرسمية + العنوان + وقت السحب + البصمة</div></div>
+  </div>
+</div>
+
+<div class="arrow">▼</div>
+
+<div class="stage">
+  <div class="stage-h"><span class="num">٤</span><h2>الخدمة والتطبيق</h2></div>
+  <div class="row">
+    <div class="box"><div class="t">FastAPI</div><div class="d">واجهات قراءة: الكليات، الجامعات، السنوات، منحنى الكلية، موضع الدرجة، مقارنة سنتين</div></div>
+    <div class="box"><div class="t">Next.js</div><div class="d">فلاتر الشعبة والجامعة والمحافظة والنوع · رسم بياني تفاعلي · شريط موضع الدرجة · تصدير PDF</div></div>
+    <div class="box"><div class="t">الاستضافة</div><div class="d">خدمة واحدة على استضافة مجانية، قاعدة البيانات مرفقة للقراءة فقط</div></div>
+  </div>
+</div>
+
+<footer>
+  <span class="pill">لا رقم بدون مصدر</span><span class="pill">لا تخمين لشعبة غير منشورة</span><span class="pill">لا خلط بين أنواع الجامعات</span>
+  <div>كل قيمة محمّلة تحمل رابط صفحتها الرسمية. الصفوف التي لم تنشر الوزارة شعبتها تُحمّل تحت «غير محدد» ولا تُوزَّع بالتخمين. الجامعات الحكومية والأهلية والخاصة والتكنولوجية والمعاهد لا تُقارن معًا في نفس الترتيب.</div>
+</footer>
+</body>
+</html>

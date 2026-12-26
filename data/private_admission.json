@@ -1,0 +1,48 @@
+{
+  "description": "Minimum admission percentages for private and non-profit (أهلية) universities, set by the joint council of private and national universities. Published per faculty group and per university group, for the general secondary certificate. Sources are quoted per table.",
+  "tables": [
+    {
+      "year": 2025,
+      "certificate": "general",
+      "source": "https://www.almasryalyoum.com/news/details/3519421 (joint council statement, 7 Aug 2025)",
+      "columns": [
+        {"university": "باقي الجامعات الأهلية", "type": "أهلي"},
+        {"university": "باقي الجامعات الخاصة، الأقصر الأهلية، دمنهور الأهلية", "type": "خاص"},
+        {"university": "جامعة الجلالة، جامعة العلمين الدولية", "type": "أهلي"},
+        {"university": "جامعة الملك سلمان الدولية، سيناء الخاصة، الوادي الجديد الأهلية، شرق بورسعيد الأهلية", "type": "أهلي"}
+      ],
+      "rows": [
+        {"faculty": "الطب البشري", "family": "medicine", "values": [81, 79, 76, 74]},
+        {"faculty": "طب الأسنان", "family": "dentistry", "values": [79, 77, 75, 73]},
+        {"faculty": "العلاج الطبيعي", "family": "physical_therapy", "values": [77, 75, 74, 72]},
+        {"faculty": "الصيدلة", "family": "pharmacy", "values": [72, 71, 70, 68]},
+        {"faculty": "الطب البيطري", "family": "veterinary", "values": [67, 66, 65, 64]},
+        {"faculty": "الهندسة", "family": "engineering", "values": [68, 67, 65, 64]},
+        {"faculty": "علوم الحاسب", "family": "computing", "values": [61, 60, 59, 58]},
+        {"faculty": "التكنولوجيا الحيوية، تكنولوجيا العلوم الصحية، التمريض، العلوم الأساسية", "family": "science", "values": [56, 55, 54, 53]},
+        {"faculty": "الفنون التطبيقية، الإعلام، اللغات والترجمة، الاقتصاد والإدارة، التربية، العلوم الاجتماعية، السياحة والفنادق، الحقوق، علوم الرياضة، الآثار", "family": "business", "values": [53, 53, 53, 52]}
+      ]
+    },
+    {
+      "year": 2026,
+      "certificate": "general",
+      "source": "https://www.almasryalyoum.com/news/details/4339084 (ministry announcement, 16 Aug 2026)",
+      "columns": [
+        {"university": "باقي الجامعات الأهلية", "type": "أهلي"},
+        {"university": "جامعة الملك سلمان الدولية", "type": "أهلي"},
+        {"university": "جامعة الجلالة", "type": "أهلي"},
+        {"university": "جامعة العلمين الدولية", "type": "أهلي"}
+      ],
+      "rows": [
+        {"faculty": "الطب البشري", "family": "medicine", "values": [85, 80, 82, 85]},
+        {"faculty": "طب الأسنان", "family": "dentistry", "values": [79, 73, 75, 79]},
+        {"faculty": "العلاج الطبيعي", "family": "physical_therapy", "values": [77, 72, 74, 77]},
+        {"faculty": "الصيدلة", "family": "pharmacy", "values": [72, 68, 70, 72]},
+        {"faculty": "الهندسة", "family": "engineering", "values": [68, 64, 65, 68]},
+        {"faculty": "الطب البيطري", "family": "veterinary", "values": [67, 64, 65, null]},
+        {"faculty": "الحاسبات والمعلومات", "family": "computing", "values": [61, 58, 59, null]},
+        {"faculty": "التكنولوجيا الحيوية", "family": "science", "values": [null, 56, null, null]}
+      ]
+    }
+  ]
+}

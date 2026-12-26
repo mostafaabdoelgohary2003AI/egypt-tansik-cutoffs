@@ -1,0 +1,14 @@
+# build artefacts — rebuild with `python3 etl/run_etl.py`
+# warehouse is rebuilt at image build time (Dockerfile) or locally with etl/run_etl.py
+data/warehouse.db
+data/warehouse.db-journal
+
+# trained models are never committed (project rule: no model weights in the repo)
+data/models/
+*.joblib
+*.pkl
+
+# python
+__pycache__/
+*.pyc
+.venv/
